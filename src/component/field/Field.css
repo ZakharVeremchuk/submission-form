@@ -1,0 +1,42 @@
+.field {
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 20px;
+}
+
+.field label {
+    width: 100px;
+}
+
+.field input {
+    width: 100%;
+    padding: 20px;
+    border-radius: 50px;
+    font-size: 20px;
+    border: 1px solid rgb(5, 215, 5);
+    color: rgb(5, 215, 5);
+}
+
+.field input:hover {
+    background-color: rgb(5, 215, 5);
+    color: whitesmoke;
+}
+
+.field input:focus {
+    outline: none;
+    color: whitesmoke;
+}
+
+.field input::placeholder {
+    color: rgb(5, 215, 5);
+}
+
+.field input:hover::placeholder {
+    color: whitesmoke;
+}
+
+.field input:focus::placeholder {
+    color: whitesmoke;
+}
+
+

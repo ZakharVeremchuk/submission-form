@@ -1,0 +1,11 @@
+button {
+    height: 60px;
+    width: 80%;
+    border-radius: 50px;
+    background-color: lightgreen;
+    color: whitesmoke;
+}
+
+button:hover {
+    background-color: green;
+}

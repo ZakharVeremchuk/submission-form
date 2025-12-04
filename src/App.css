@@ -1,0 +1,14 @@
+#root {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  align-items: center;
+  border: 2px solid green;
+  border-radius: 50px;
+  height: 100%;
+}
+
+.header {
+  color: green;
+}
